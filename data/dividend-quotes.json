@@ -4,43 +4,43 @@
   "quotes": {
     "030190": {
       "price": 17170,
-      "basisDate": "2026-11-27"
+      "basisDate": "2026-11-30"
     },
     "105560": {
-      "price": 144500,
-      "basisDate": "2026-11-27"
+      "price": 145100,
+      "basisDate": "2026-11-30"
     },
     "175330": {
-      "price": 24100,
-      "basisDate": "2026-11-27"
+      "price": 24300,
+      "basisDate": "2026-11-30"
     },
     "000810": {
-      "price": 522000,
-      "basisDate": "2026-11-27"
+      "price": 543000,
+      "basisDate": "2026-11-30"
     },
     "033780": {
-      "price": 176800,
-      "basisDate": "2026-11-27"
+      "price": 175300,
+      "basisDate": "2026-11-30"
     },
     "049720": {
-      "price": 8380,
-      "basisDate": "2026-11-27"
+      "price": 8410,
+      "basisDate": "2026-11-30"
     },
     "000270": {
-      "price": 95000,
-      "basisDate": "2026-11-27"
+      "price": 97500,
+      "basisDate": "2026-11-30"
     },
     "003690": {
-      "price": 11670,
-      "basisDate": "2026-11-27"
+      "price": 11850,
+      "basisDate": "2026-11-30"
     },
     "214320": {
-      "price": 16870,
-      "basisDate": "2026-11-27"
+      "price": 17030,
+      "basisDate": "2026-11-30"
     },
     "241560": {
-      "price": 48850,
-      "basisDate": "2026-11-27"
+      "price": 48900,
+      "basisDate": "2026-11-30"
     }
   }
 }
