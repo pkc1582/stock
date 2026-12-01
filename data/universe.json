@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-24T07:54:45+09:00",
-  "basisDate": "2026-11-20",
+  "generatedAt": "2026-12-01T09:20:33+09:00",
+  "basisDate": "2026-11-27",
   "status": "provisional_name_classification",
   "managed_item_checked": false,
   "source": {
@@ -26,17 +26,17 @@
     "KRX 공식 종목분류와 지정 상태를 교차검증하기 전에는 1차 정량 선별에만 사용해야 합니다."
   ],
   "counts": {
-    "providerRows": 2768,
+    "providerRows": 2769,
     "kospi": 827,
     "kosdaq": 1834,
     "classified": {
-      "common_candidate": 2564,
+      "common_candidate": 2565,
       "name_likely_preferred": 3,
-      "name_likely_spac": 70,
+      "name_likely_spac": 69,
       "name_likely_reit": 24
     },
-    "preliminaryEligible": 2564,
-    "knownExcluded": 97
+    "preliminaryEligible": 2565,
+    "knownExcluded": 96
   },
   "companies": [
     {
@@ -15554,7 +15554,7 @@
     {
       "code": "205500",
       "isin": "KR7205500002",
-      "name": "넥써쓰",
+      "name": "원",
       "corporationName": "(주)넥써쓰",
       "corporateRegistrationNumber": "1101115501302",
       "market": "KOSDAQ",
@@ -16464,8 +16464,8 @@
     {
       "code": "223310",
       "isin": "KR7223310004",
-      "name": "사토시홀딩스",
-      "corporationName": "사토시홀딩스(주)",
+      "name": "한국첨단솔루션",
+      "corporationName": "(주)한국첨단솔루션",
       "corporateRegistrationNumber": "1101114519281",
       "market": "KOSDAQ",
       "classification": "common_candidate",
@@ -19544,8 +19544,8 @@
     {
       "code": "309930",
       "isin": "KR7309930006",
-      "name": "조이웍스앤코",
-      "corporationName": "(주)조이웍스앤코",
+      "name": "온길 넥스트",
+      "corporationName": "(주)온길 넥스트",
       "corporateRegistrationNumber": "1101116891801",
       "market": "KOSDAQ",
       "classification": "common_candidate",
@@ -24512,20 +24512,6 @@
       "exclusionReason": null
     },
     {
-      "code": "474930",
-      "isin": "KR7474930005",
-      "name": "신한제13호스팩",
-      "corporationName": "신한제13호기업인수목적주식회사",
-      "corporateRegistrationNumber": "1101118823828",
-      "market": "KOSDAQ",
-      "classification": "name_likely_spac",
-      "classificationBasis": "conservative_name_heuristic",
-      "classificationVerified": false,
-      "managementStatus": "unverified",
-      "eligibleForPreliminaryScreen": false,
-      "exclusionReason": "name_indicates_spac"
-    },
-    {
       "code": "475040",
       "isin": "KR7475040002",
       "name": "스트라드비젼",
@@ -25420,6 +25406,20 @@
       "managementStatus": "unverified",
       "eligibleForPreliminaryScreen": false,
       "exclusionReason": "name_indicates_spac"
+    },
+    {
+      "code": "498150",
+      "isin": "KR7498150002",
+      "name": "엠비디",
+      "corporationName": "엠비디(주)",
+      "corporateRegistrationNumber": "1345110252095",
+      "market": "KOSDAQ",
+      "classification": "common_candidate",
+      "classificationBasis": "conservative_name_heuristic",
+      "classificationVerified": false,
+      "managementStatus": "unverified",
+      "eligibleForPreliminaryScreen": true,
+      "exclusionReason": null
     },
     {
       "code": "498390",
