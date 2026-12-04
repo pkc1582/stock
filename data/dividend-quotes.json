@@ -3,44 +3,44 @@
   "source": "Yahoo Finance 차트 API (KRX 정규장 종가)",
   "quotes": {
     "030190": {
-      "price": 16940,
-      "basisDate": "2026-12-03"
+      "price": 16880,
+      "basisDate": "2026-12-04"
     },
     "105560": {
-      "price": 150500,
-      "basisDate": "2026-12-03"
+      "price": 149300,
+      "basisDate": "2026-12-04"
     },
     "175330": {
-      "price": 24350,
-      "basisDate": "2026-12-03"
+      "price": 23800,
+      "basisDate": "2026-12-04"
     },
     "000810": {
-      "price": 566000,
-      "basisDate": "2026-12-03"
+      "price": 560000,
+      "basisDate": "2026-12-04"
     },
     "033780": {
-      "price": 168800,
-      "basisDate": "2026-12-03"
+      "price": 170500,
+      "basisDate": "2026-12-04"
     },
     "049720": {
-      "price": 8650,
-      "basisDate": "2026-12-03"
+      "price": 8570,
+      "basisDate": "2026-12-04"
     },
     "000270": {
-      "price": 99000,
-      "basisDate": "2026-12-03"
+      "price": 97900,
+      "basisDate": "2026-12-04"
     },
     "003690": {
-      "price": 12020,
-      "basisDate": "2026-12-03"
+      "price": 11720,
+      "basisDate": "2026-12-04"
     },
     "214320": {
-      "price": 17230,
-      "basisDate": "2026-12-03"
+      "price": 17050,
+      "basisDate": "2026-12-04"
     },
     "241560": {
-      "price": 49350,
-      "basisDate": "2026-12-03"
+      "price": 47550,
+      "basisDate": "2026-12-04"
     }
   }
 }
